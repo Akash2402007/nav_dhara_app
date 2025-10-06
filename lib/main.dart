@@ -25,8 +25,6 @@ import 'package:my_business_app/screens/game.dart';
 import 'package:my_business_app/screens/home_screen.dart';
 import 'package:my_business_app/screens/splash_screen.dart';
 import 'package:my_business_app/themes/theme.dart';
-
-import 'catalog/ecommerce.dart';
 import 'catalog/seeds.dart';
 
 void main() {
