@@ -13,18 +13,13 @@ import 'package:my_business_app/modern_tech/organic_farming.dart';
 import 'package:my_business_app/modern_tech/precision_farming.dart';
 import 'package:my_business_app/pages/Simulator.dart';
 import 'package:my_business_app/pages/chatbot_page.dart';
-import 'package:my_business_app/pages/chatbot_splash.dart';
-import 'package:my_business_app/pages/farmer_progress_page.dart';
-import 'package:my_business_app/pages/profile_page.dart';
 import 'package:my_business_app/pages/task_page.dart';
 import 'package:my_business_app/pages/training_page.dart';
 import 'package:my_business_app/resource_page/modern_tech.dart';
 import 'package:my_business_app/screens/category_screen.dart';
 import 'package:my_business_app/screens/community.dart';
-import 'package:my_business_app/screens/game.dart';
 import 'package:my_business_app/screens/home_screen.dart';
 import 'package:my_business_app/screens/splash_screen.dart';
-import 'package:my_business_app/themes/theme.dart';
 import 'catalog/seeds.dart';
 
 void main() {
